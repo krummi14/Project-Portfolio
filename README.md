@@ -1,59 +1,159 @@
-# Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.24.
+<h1 align="center">Personal Portfolio</h1>
 
-## Development server
+<p align="center">
+  <strong>Personal Portfolio Website built with Angular</strong><br>
+  A modern and responsive portfolio showcasing my skills,
+  projects, and professional experience.
+</p>
 
-To start a local development server, run:
+---
+
+<h2>📌 About the Project</h2>
+
+This project is a personal portfolio website developed
+using Angular.
+
+Its purpose is to showcase my technical skills, professional
+background, and development projects in a modern and
+structured way.
+
+The portfolio serves as a digital business card, providing
+visitors, potential employers, and developers with an overview
+of my work, experience, and technical expertise.
+
+<h2>🎯 Project Goals</h2>
+
+- Showcase my personal and technical skills.
+- Present completed and ongoing projects.
+- Highlight my professional experience and background.
+- Provide contact information and networking opportunities.
+- Build a modern and responsive web application.
+- Demonstrate my knowledge of Angular and frontend development.
+
+<h2>✨ Features</h2>
+
+- **Home:** Introduction and welcome section.
+- **About Me:** Personal information and professional background.
+- **Skills:** Overview of technical skills and technologies.
+- **Projects:** Showcase of selected development projects.
+- **Contact:** Contact information and communication options.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+- **Angular Components:** Modular and reusable application structure.
+
+<h2>🛠️ Technologies</h2>
+
+The project is built using the following technologies:
+
+- Angular
+- TypeScript
+- HTML5
+- CSS3 / SCSS
+- JavaScript
+- Git and GitHub
+
+<h2>📂 Project Structure</h2>
+
+```text
+portfolio/
+│
+├── src/
+│   ├── app/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── models/
+│   │   └── app.component.ts
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   └── icons/
+│   │
+│   ├── styles.scss
+│   └── index.html
+│
+├── angular.json
+├── package.json
+├── tsconfig.json
+└── README.md
+```
+
+<h2>⚙️ Prerequisites</h2>
+
+Before running the project, make sure you have installed:
+
+- Node.js
+- npm
+- Angular CLI
+
+<h2>🚀 Installation and Setup</h2>
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/USERNAME/portfolio.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd portfolio
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the Angular development server:
 
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+5. Open your browser and navigate to:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```text
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+<h2>🏗️ Build</h2>
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+To create a production build, run:
 
 ```bash
 ng build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The generated production files will be available
+in the `dist/` directory.
 
-## Running unit tests
+<h2>📸 Screenshots</h2>
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+<p align="center">
+  <img src="src/assets/images/portfolio-preview.png"
+       alt="Portfolio Website Preview"
+       width="800">
+</p>
 
-```bash
-ng test
-```
+<h2>📈 Future Improvements</h2>
 
-## Running end-to-end tests
+The portfolio will be continuously maintained and improved
+with new features, projects, and content.
 
-For end-to-end (e2e) testing, run:
+<h2>📬 Contact</h2>
 
-```bash
-ng e2e
-```
+Feel free to get in touch if you have any questions,
+suggestions, or collaboration opportunities.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- **Name:** Your Name
+- **Email:** your.email@example.com
+- **GitHub:** https://github.com/USERNAME
+- **Website:** https://your-website.com
 
-## Additional Resources
+---
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+<p align="center">
+  Built with ❤️ using Angular.
+</p>
