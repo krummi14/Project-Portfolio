@@ -1,0 +1,70 @@
+@use 'base/variables' as *;
+@use 'base/mixins' as *;
+
+:host {
+  --brand-logo-symbol-size: 56px;
+  --brand-logo-font-size: 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: $color-brand-logo-background;
+  transition: transform $transition-duration ease;
+
+  @include mobile {
+    --brand-logo-symbol-size: 40px;
+    --brand-logo-font-size: 24px;
+  }
+}
+
+:host(.brand_logo--small) {
+  --brand-logo-symbol-size: 40px;
+  --brand-logo-font-size: 24px;
+}
+
+@media (max-width: $breakpoint-xsmall) {
+  :host {
+    --brand-logo-symbol-size: 32px;
+    --brand-logo-font-size: 20px;
+  }
+}
+
+:host(:hover) {
+  transform: scale(1.05);
+
+  .brand_logo_name {
+    color: $color-accent;
+  }
+
+  .brand_logo_symbol {
+    fill: $color-text-light;
+  }
+}
+
+.brand_logo_symbol {
+  display: block;
+  flex-shrink: 0;
+  width: var(--brand-logo-symbol-size);
+  height: var(--brand-logo-symbol-size);
+  fill: $color-accent;
+  transition: fill $transition-duration ease;
+}
+
+.brand_logo_text {
+  @include flex-column;
+}
+
+:host(.brand_logo--name-hidden-on-mobile) .brand_logo_text {
+  @include mobile {
+    display: none;
+  }
+}
+
+.brand_logo_name {
+  display: block;
+  font-size: var(--brand-logo-font-size);
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -0.8px;
+  color: $color-text-light;
+  transition: color $transition-duration ease;
+}

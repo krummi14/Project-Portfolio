@@ -1,0 +1,30 @@
+<header class="site_header">
+  <div class="site_header_inner">
+
+    <nav id="main-navigation" class="main_navigation" [class.main_navigation--open]="isMobileMenuOpen()">
+      <button type="button" class="language_switch"
+        [attr.aria-label]="languageService.translate('navigation.switchLanguage')" (click)="switchLanguage()">
+        <img class="language_switch_icon" [src]="languageIconSrc()" alt="" />
+        <img class="language_switch_icon language_switch_icon--hover" [src]="languageIconHoverSrc()" alt="" />
+      </button>
+
+      @for (sectionLink of sectionLinks; track sectionLink.fragment) {
+      <a class="main_navigation_link" routerLink="/" [fragment]="sectionLink.fragment" (click)="closeMobileMenu()">
+        {{ languageService.translate(sectionLink.labelKey) }}
+      </a>
+      }
+    </nav>
+
+    <a class="site_header_logo_link" routerLink="/" fragment="hero" aria-label="Home" (click)="closeMobileMenu()">
+      <app-brand-logo size="large" [hideNameOnMobile]="true" />
+    </a>
+
+    <button type="button" class="burger_button" [class.burger_button--open]="isMobileMenuOpen()"
+      aria-controls="main-navigation" [attr.aria-expanded]="isMobileMenuOpen()"
+      [attr.aria-label]="languageService.translate(burgerButtonLabelKey())" (click)="toggleMobileMenu()">
+      <span class="burger_button_line"></span>
+      <span class="burger_button_line"></span>
+      <span class="burger_button_line"></span>
+    </button>
+  </div>
+</header>

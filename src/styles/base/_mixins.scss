@@ -1,0 +1,46 @@
+@use 'variables' as *;
+
+@mixin flex-center($direction: row, $gap: 0) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  gap: $gap;
+}
+
+@mixin flex-between($align: center, $gap: 0) {
+  display: flex;
+  justify-content: space-between;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin flex-column($gap: 0, $align: stretch) {
+  display: flex;
+  flex-direction: column;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin page-container {
+  width: 100%;
+  max-width: $page-max-width;
+  margin: 0 auto;
+  padding: 0 96px;
+
+  @media (max-width: $breakpoint-small) {
+    padding: 0 16px;
+  }
+}
+
+@mixin mobile {
+  @media (max-width: $breakpoint-mobile) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: ($breakpoint-mobile + 1)) {
+    @content;
+  }
+}

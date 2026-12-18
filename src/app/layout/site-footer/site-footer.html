@@ -1,0 +1,20 @@
+<footer class="footer">
+  <div class="footer_inner">
+    <div class="footer_identity">
+      <a routerLink="/" fragment="hero" aria-label="Home">
+        <app-brand-logo size="small" />
+      </a>
+      <p class="footer_info">{{ languageService.translate('footer.jobTitle') }}</p>
+      <p class="footer_info">{{ languageService.translate('footer.location') }}</p>
+    </div>
+
+    <p class="footer_copyright">&copy; {{ fullName }} {{ currentYear }}</p>
+
+    <nav class="footer_links" aria-label="Footer">
+      <a class="footer_link" [href]="profileLinks.github" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="footer_link" [href]="profileLinks.linkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="footer_link" [href]="profileLinks.email">{{ languageService.translate('footer.email') }}</a>
+      <a class="footer_link" routerLink="/legal-notice">{{ languageService.translate('footer.legalNotice') }}</a>
+    </nav>
+  </div>
+</footer>
