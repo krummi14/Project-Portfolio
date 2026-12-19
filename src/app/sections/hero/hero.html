@@ -1,0 +1,62 @@
+<section id="hero" class="hero">
+  <div class="hero_content">
+    <h2 class="hero_job_title">{{ languageService.translate('hero.jobTitle') }}</h2>
+    <h1 class="hero_name">{{ fullName }}</h1>
+
+    <div class="hero_actions">
+      <a class="hero_button" routerLink="/" fragment="projects">
+        {{ languageService.translate('hero.checkMyWork') }}
+      </a>
+      <a class="hero_button" routerLink="/" fragment="contact">
+        {{ languageService.translate('hero.contactMe') }}
+      </a>
+    </div>
+  </div>
+
+  <div class="hero_scroll_indicator">
+    <a class="hero_scroll_button" routerLink="/" fragment="about-me"
+      [attr.aria-label]="languageService.translate('hero.scrollDown')">
+      <svg class="hero_scroll_arrow" viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M8 2 V13 M3 8.5 L8 13.5 L13 8.5" />
+      </svg>
+    </a>
+    <span class="hero_line"></span>
+  </div>
+
+  <div class="hero_social_sidebar">
+    <a class="hero_email" [href]="emailHref">{{ emailAddress }}</a>
+
+    <div class="hero_social_links">
+      <a class="hero_social_link hero_social_link--mobile-only" [href]="emailHref"
+        [attr.aria-label]="languageService.translate('hero.email')">
+        <img class="hero_social_icon" [src]="mailIconSrc" alt="" />
+        <img class="hero_social_icon hero_social_icon--hover" [src]="mailHoverIconSrc" alt="" />
+      </a>
+
+      @for (socialLink of socialLinks; track socialLink.label) {
+      <a class="hero_social_link" [href]="socialLink.href" target="_blank" rel="noopener noreferrer"
+        [attr.aria-label]="socialLink.label">
+        <img class="hero_social_icon" [src]="socialLink.iconSrc" alt="" />
+        <img class="hero_social_icon hero_social_icon--hover" [src]="socialLink.hoverIconSrc" alt="" />
+      </a>
+      }
+    </div>
+
+    <span class="hero_line hero_line--light"></span>
+  </div>
+
+  <div class="hero_marquee">
+    <div class="hero_marquee_track">
+      @for (copy of marqueeCopies; track copy) {
+      <ul class="hero_marquee_list" [attr.aria-hidden]="copy > 0 ? 'true' : null">
+        @for (itemKey of marqueeItemKeys; track itemKey) {
+        <li class="hero_marquee_item">
+          <img class="hero_marquee_dot" [src]="marqueeDotSrc" alt="" />
+          {{ languageService.translate(itemKey) }}
+        </li>
+        }
+      </ul>
+      }
+    </div>
+  </div>
+</section>
