@@ -1,0 +1,35 @@
+<section id="skills" class="skills">
+  <div class="skills_inner">
+    <p class="skills_subtitle">{{ languageService.translate('skills.subtitle') }}</p>
+
+    <div class="skills_layout">
+      <div class="skills_panel">
+        <h2 class="skills_title">{{ languageService.translate('skills.title') }}</h2>
+        <div class="skills_description">
+          <p class="skills_paragraph">{{ languageService.translate('skills.description') }}</p>
+          <p class="skills_paragraph">{{ languageService.translate('skills.descriptionPractice') }}</p>
+        </div>
+
+        <div class="skills_cta">
+          <h3 class="skills_cta_title">
+            {{ languageService.translate('skills.ctaTitle') }}
+            <span class="skills_cta_highlight">{{ languageService.translate('skills.ctaHighlight') }}</span>
+          </h3>
+          <p class="skills_paragraph">{{ languageService.translate('skills.ctaText') }}</p>
+          <a class="skills_button" routerLink="/" fragment="contact">
+            {{ languageService.translate('skills.ctaButton') }}
+          </a>
+        </div>
+      </div>
+
+      <ul class="skills_grid">
+        @for (skill of skills; track skill.name) {
+        <li class="skills_item">
+          <img class="skills_icon" [src]="skill.iconSrc" alt="" />
+          <span class="skills_name">{{ skill.name }}</span>
+        </li>
+        }
+      </ul>
+    </div>
+  </div>
+</section>

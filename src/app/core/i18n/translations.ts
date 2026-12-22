@@ -18,7 +18,7 @@ const ENGLISH_TRANSLATIONS = {
   'hero.email': 'Send an email',
   'hero.marquee.remoteWork': 'Hybrid',
   'hero.marquee.jobTitle': 'Application Engineer',
-  'hero.marquee.location': 'Based in Germany',
+  'hero.marquee.location': 'Based in Germany/ Heilbronn',
   'hero.marquee.openToWork': 'Working in IT',
   'aboutMe.subtitle': 'Who I am',
   'aboutMe.title': 'About me',
@@ -30,7 +30,17 @@ const ENGLISH_TRANSLATIONS = {
   'aboutMe.strengths':
     'I see my strength in analysing technical problems systematically, grasping connections quickly and getting to grips with new technologies on my own. I am also willing to keep developing myself and to take on new technical challenges. I want to combine my existing skills with my newly acquired IT knowledge and establish myself as a competent Application Engineer in the long term.',
   'aboutMe.location':
-    'Location: Bad Friedrichshall',
+    'Location: Heilbronn',
+  'skills.subtitle': 'Technologies',
+  'skills.title': 'Skill Set',
+  'skills.description':
+    'For me, technology is a toolkit for understanding complex requirements and turning them into well-thought-out solutions. As part of my IT training, I work with modern frontend technologies and have developed a solid understanding of modern web application development – from user interfaces and APIs to backend structures.',
+  'skills.descriptionPractice':
+    'In my current role as an Application Engineer, I continue to deepen this knowledge through hands-on experience and broaden my perspective on the interaction between software, data, and infrastructure. I combine software development knowledge with a practical, application-oriented mindset, independently explore new topics, and strive not only to apply technologies but also to truly understand the underlying concepts and technical relationships.',
+  'skills.ctaTitle': 'Looking for something',
+  'skills.ctaHighlight': 'specific?',
+  'skills.ctaText': 'Contact me! I keep expanding my skill set.',
+  'skills.ctaButton': "Let's talk",
 } as const;
 
 export type TranslationKey = keyof typeof ENGLISH_TRANSLATIONS;
@@ -53,7 +63,7 @@ const GERMAN_TRANSLATIONS: Record<TranslationKey, string> = {
   'hero.email': 'E-Mail schreiben',
   'hero.marquee.remoteWork': 'Hybrid',
   'hero.marquee.jobTitle': 'Application Engineer',
-  'hero.marquee.location': 'Bad Friedrichshall',
+  'hero.marquee.location': 'Heilbronn',
   'hero.marquee.openToWork': 'Im IT-Bereich tätig',
   'aboutMe.subtitle': 'Wer ich bin',
   'aboutMe.title': 'Über mich',
@@ -65,7 +75,17 @@ const GERMAN_TRANSLATIONS: Record<TranslationKey, string> = {
   'aboutMe.strengths':
     'Ich sehe meine Stärke darin, technische Probleme systematisch zu analysieren, Zusammenhänge schnell zu erfassen und mich eigenständig in neue Technologien einzuarbeiten. Dabei bringe ich auch die Bereitschaft mit, mich kontinuierlich weiterzuentwickeln und neue technische Herausforderungen anzunehmen. Ich möchte meine bisherigen Fähigkeiten mit meinem neu erworbenen IT-Wissen verbinden und mich langfristig zu einem kompetenten Application Engineer festigen.',
   'aboutMe.location':
-    'Standort: Bad Friedrichshall',
+    'Standort: Heilbronn',
+  'skills.subtitle': 'Technologien',
+  'skills.title': 'Fähigkeiten',
+  'skills.description':
+    'Technologien sind für mich ein Werkzeugkasten, um komplexe Anforderungen zu verstehen und daraus durchdachte Lösungen zu entwickeln. Im Rahmen meiner IT-Weiterbildung arbeite ich mit modernen Frontend-Technologien und habe ein fundiertes Verständnis für die Entwicklung moderner Webanwendungen aufgebaut – von der Benutzeroberfläche über Schnittstellen bis hin zu Backend-Strukturen.',
+  'skills.descriptionPractice':
+    'In meiner heutigen Tätigkeit als Application Engineer vertiefe ich dieses Wissen in der Praxis und erweitere meinen Blick auf das Zusammenspiel von Software, Daten und Infrastruktur. Dabei verbinde ich Entwicklungsverständnis mit anwendungsorientiertem Denken, arbeite mich eigenständig in neue Themen ein und habe den Anspruch, technische Zusammenhänge nicht nur anzuwenden, sondern wirklich zu verstehen.',
+  'skills.ctaTitle': 'Du suchst eine bestimmte',
+  'skills.ctaHighlight': 'Technologie?',
+  'skills.ctaText': 'Kontaktiere mich! Ich erweitere mein Skillset kontinuierlich.',
+  'skills.ctaButton': 'Reden wir',
 };
 
 export const TRANSLATIONS: Record<Language, Record<TranslationKey, string>> = {

@@ -1,0 +1,209 @@
+@use 'base/variables' as *;
+@use 'base/mixins' as *;
+
+$skills-gradient-end: rgba(8, 70, 59, 1);
+
+.skills {
+  position: relative;
+  padding: 64px 0;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 700px;
+    height: 700px;
+    background: radial-gradient(circle, rgba($color-accent, 0.15) 0%, transparent 70%);
+    filter: blur(60px);
+    transform: translateY(-50%);
+    pointer-events: none;
+
+    @include mobile {
+      width: 400px;
+      height: 400px;
+    }
+  }
+
+  @include mobile {
+    padding: 40px 0;
+  }
+}
+
+.skills_inner {
+  @include page-container;
+  position: relative;
+}
+
+.skills_subtitle {
+  margin-bottom: 24px;
+  font-family: $font-code;
+  font-size: 24px;
+  font-weight: 500;
+  color: $color-accent;
+
+  @include mobile {
+    text-align: center;
+  }
+}
+
+.skills_layout {
+  @include flex-between(center, 80px);
+
+  @media (max-width: 1200px) {
+    gap: 48px;
+  }
+
+  @include mobile {
+    flex-direction: column;
+  }
+}
+
+.skills_panel {
+  @include flex-column(32px);
+  flex: 1;
+  max-width: 560px;
+  padding: 32px;
+  border: 1px solid rgba($color-accent, 0.3);
+  border-radius: 40px;
+  background: linear-gradient(135deg, rgba($color-background-dark, 0.7) 0%, rgba($skills-gradient-end, 0.3) 100%);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  transition: border-color $transition-duration ease, box-shadow $transition-duration ease;
+
+  &:hover {
+    border-color: $color-accent;
+    box-shadow: 0 8px 40px rgba($color-accent, 0.1);
+  }
+
+  @include mobile {
+    max-width: 100%;
+  }
+
+  @media (max-width: $breakpoint-small) {
+    gap: 24px;
+    padding: 24px 16px;
+    border-radius: 32px;
+  }
+}
+
+.skills_title {
+  font-family: $font-code;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: $color-accent;
+
+  @media (max-width: 1200px) {
+    font-size: 48px;
+  }
+
+  @media (max-width: $breakpoint-small) {
+    font-size: 40px;
+  }
+
+  @media (max-width: $breakpoint-xsmall) {
+    font-size: 32px;
+  }
+}
+
+.skills_description {
+  @include flex-column(16px);
+}
+
+.skills_paragraph {
+  line-height: 1.5;
+}
+
+.skills_cta {
+  @include flex-column(24px, flex-start);
+
+  @include mobile {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+.skills_cta_title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  @media (max-width: $breakpoint-small) {
+    font-size: 16px;
+  }
+}
+
+.skills_cta_highlight {
+  font-family: $font-code;
+  color: $color-accent;
+}
+
+.skills_button {
+  @include flex-center;
+  height: 40px;
+  padding: 0 24px;
+  border: 1px solid $color-text-light;
+  border-radius: 100px;
+  transition: all $transition-duration ease;
+
+  &:hover,
+  &:focus-visible {
+    border-color: $color-accent;
+    background-color: $color-accent;
+    color: $color-background-dark;
+  }
+}
+
+.skills_grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  flex: 1;
+  gap: 64px 32px;
+  width: 100%;
+  list-style: none;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px 24px;
+  }
+
+  @media (max-width: $breakpoint-small) {
+    gap: 32px 16px;
+  }
+}
+
+.skills_item {
+  @include flex-column(16px, center);
+  transition: transform $transition-duration ease;
+
+  &:hover {
+    transform: translateY(-8px);
+
+    .skills_icon {
+      filter: drop-shadow(0 0 16px rgba($color-accent, 0.5));
+    }
+
+    .skills_name {
+      color: $color-accent;
+    }
+  }
+}
+
+.skills_icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  transition: filter $transition-duration ease;
+
+  @media (max-width: $breakpoint-small) {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+.skills_name {
+  color: $color-text-muted;
+  white-space: nowrap;
+  transition: color $transition-duration ease;
+}
