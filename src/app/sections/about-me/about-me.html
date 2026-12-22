@@ -1,0 +1,29 @@
+<section id="about-me" class="about_me">
+  <div class="about_me_inner">
+    <div class="about_me_image_wrapper">
+      @if (isProfileImageAvailable()) {
+      <img class="about_me_image" [src]="profileImageSrc" [alt]="languageService.translate('aboutMe.profileImageAlt')"
+        (error)="hideProfileImage()" />
+      } @else {
+      <div class="about_me_image about_me_image--placeholder" aria-hidden="true">{{ initials }}</div>
+      }
+    </div>
+
+    <div class="about_me_text">
+      <p class="about_me_subtitle">{{ languageService.translate('aboutMe.subtitle') }}</p>
+      <div class="about_me_panel">
+        <h2 class="about_me_title">{{ languageService.translate('aboutMe.title') }}</h2>
+        <p class="about_me_paragraph">{{ languageService.translate('aboutMe.intro') }}</p>
+        <ul class="about_me_highlights">
+          @for (highlight of highlights; track highlight.textKey) {
+          <li class="about_me_highlight">
+            <img class="about_me_highlight_icon" [src]="highlight.iconSrc" alt="" />
+            <p class="about_me_paragraph about_me_paragraph--muted">{{ languageService.translate(highlight.textKey) }}
+            </p>
+          </li>
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
